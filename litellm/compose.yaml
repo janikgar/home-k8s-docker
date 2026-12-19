@@ -26,7 +26,7 @@ services:
       start_period: 1m  # Wait 40 seconds after container start before beginning health checks
 
   db:
-    image: postgres:16.16@sha256:ce81150802644ddfac1db4da9e63be6f2a3818aa6ee98a7a28838aeea65dc37a
+    image: postgres:16.16@sha256:46c592b0bb6e4fe0b4278f2263ce1fe1e82354d143ffb55469e17a07a0fe0a2f
     restart: always
     container_name: litellm_db
     environment:
