@@ -82,7 +82,6 @@ loki.write "grafana_cloud_loki" {
   external_labels = {}
 }
 
-
 // Mimir native scrapers
 // ========================================
 prometheus.exporter.snmp "snmp" {
@@ -121,7 +120,7 @@ prometheus.exporter.snmp "snmp" {
     },
     {
       "name"    = "picluster-04",
-      "address" = "192.168.1.118",
+      "address" = "192.168.1.117",
       "module"  = "if_mib",
     },
   ]
@@ -159,22 +158,6 @@ prometheus.exporter.blackbox "remote_dns" {
   }
 }
 
-prometheus.exporter.blackbox "local_dns" {
-  config_file = "/etc/alloy/blackbox.yaml"
-
-  target {
-    name    = "local_dns"
-    address = "192.168.1.1"
-    module  = "local_dns"
-  }
-
-  target {
-    name    = "local_dns"
-    address = "192.168.1.3"
-    module  = "local_dns"
-  }
-}
-
 prometheus.exporter.cadvisor "cadvisor" {
   store_container_labels = false
   docker_only            = true
@@ -199,7 +182,7 @@ discovery.relabel "k8s_node" {
       __address__ = "192.168.1.250:9100",
     }],
     [{
-      __address__ = "192.168.1.118:9100",
+      __address__ = "192.168.1.117:9100",
     }],
   )
 
@@ -268,21 +251,6 @@ discovery.relabel "remote_dns_alloy" {
 
 }
 
-discovery.relabel "local_dns_alloy" {
-  targets = prometheus.exporter.blackbox.local_dns.targets
-
-  rule {
-    source_labels = ["__param_target"]
-    target_label  = "instance"
-  }
-
-  rule {
-    target_label = "job"
-    replacement  = "local_dns"
-  }
-
-}
-
 discovery.relabel "loki" {
   targets = [{
     __address__ = "192.168.1.28:30002",
@@ -340,7 +308,6 @@ discovery.relabel "syno_node" {
 
 // Metric scrapers
 // ========================================
-
 
 prometheus.scrape "minio" {
   targets = [{
@@ -413,12 +380,6 @@ prometheus.scrape "http_ping_alloy" {
 
 prometheus.scrape "remote_dns_alloy" {
   targets = discovery.relabel.remote_dns_alloy.output
-  forward_to = [prometheus.remote_write.cloud.receiver]
-  scrape_interval = "2m"
-}
-
-prometheus.scrape "local_dns_alloy" {
-  targets = discovery.relabel.local_dns_alloy.output
   forward_to = [prometheus.remote_write.cloud.receiver]
   scrape_interval = "2m"
 }
@@ -725,7 +686,6 @@ otelcol.exporter.otlp "default" {
     }
   }
 }
-
 
 // Metric writers
 // ========================================

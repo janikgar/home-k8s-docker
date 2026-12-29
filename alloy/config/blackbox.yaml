@@ -5,12 +5,6 @@ modules:
     dns:
       query_name: "www.google.com"
       query_type: "A"
-  local_dns:
-    prober: dns
-    timeout: 5s
-    dns:
-      query_name: "certs.home.lan"
-      query_type: "CNAME"
   http_2xx:
     prober: http
     http:

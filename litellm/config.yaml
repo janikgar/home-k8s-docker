@@ -14,7 +14,7 @@ model_list:
        model: gemma4:e2b
        created_by: Admin
        created_at: "2026-11-08T00:00:00Z"
-       api_base: http://192.168.1.242:11434
+       api_base: http://rohan.tailc6343.ts.net:11434
        custom_llm_provider: ollama_chat
        input_cost_per_token: 4e-8
        output_cost_per_token: 8e-8
@@ -25,7 +25,7 @@ model_list:
        model: gemma4:12b
        created_by: Admin
        created_at: "2026-11-08T00:00:00Z"
-       api_base: http://192.168.1.242:11434
+       api_base: http://rohan.tailc6343.ts.net:11434
        custom_llm_provider: ollama_chat
        input_cost_per_token: 5e-8
        output_cost_per_token: 2.5e-7
@@ -36,7 +36,7 @@ model_list:
        model: qwen3.5:4b
        created_by: Admin
        created_at: "2026-11-08T00:00:00Z"
-       api_base: http://192.168.1.242:11434
+       api_base: http://rohan.tailc6343.ts.net:11434
        custom_llm_provider: ollama_chat
        input_cost_per_token: 5e-8
        output_cost_per_token: 2e-7
@@ -47,7 +47,7 @@ model_list:
        model: qwen3.5:9b
        created_by: Admin
        created_at: "2026-11-08T00:00:00Z"
-       api_base: http://192.168.1.242:11434
+       api_base: http://rohan.tailc6343.ts.net:11434
        custom_llm_provider: ollama_chat
        input_cost_per_token: 1e-7
        output_cost_per_token: 4e-7
