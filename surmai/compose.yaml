@@ -7,7 +7,7 @@ services:
     # latest images point to released versions
     # For the yet unreleased updates, use the main tag i.e.
     # image: ghcr.io/rohitkumbhar/surmai:main
-    image: ghcr.io/rohitkumbhar/surmai:v0.6.3@sha256:dc34e6225297cde16facb75c5814c4e3c6f35d635f38a8f1f6764851a02aeeea
+    image: ghcr.io/rohitkumbhar/surmai:v0.10.1@sha256:2cc1a5bcf6d58b1f2dd851afc13abfc7cd277cc442e1e6a96a77a502cdec5f48
     command:
       - sh
       - -c
