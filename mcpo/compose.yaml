@@ -3,7 +3,7 @@ services:
     container_name: mcpo
     ports:
       - 8002:8000
-    image: ghcr.io/open-webui/mcpo:main@sha256:325fd1f6638c8f92af9017da51632f677b80f69229db678ad67e0651b8748583
+    image: ghcr.io/open-webui/mcpo:main@sha256:8ebc7392c21df13fa08531b7700401d93a67a4b72f0e7196ebfad1758c2b9faa
     volumes:
       - ./config.json:/opt/config.json:ro
       - ./data:/root
