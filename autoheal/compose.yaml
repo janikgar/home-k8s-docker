@@ -1,7 +1,7 @@
 services:
   autoheal:
     container_name: autoheal
-    image: willfarrell/autoheal:latest@sha256:d8bfce3b601609336e3f2a752853ecb631fbd3738ea404b9f164f9328b996bd3
+    image: willfarrell/autoheal:latest@sha256:e580a5fa80558f2e77434acd738f61007669342824d16c10f96896aedff79607
     environment:
       AUTOHEAL_CONTAINER_LABEL: all
     volumes:
