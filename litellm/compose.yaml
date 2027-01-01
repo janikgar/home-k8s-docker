@@ -1,6 +1,6 @@
 services:
   litellm:
-    image: ghcr.io/berriai/litellm:1.114.2@sha256:485aeebdc9bf05f88d8c1d813cc2d67c5f61865647d7f65e3bc6dbcc0ce13636
+    image: ghcr.io/berriai/litellm:1.116.0@sha256:afa959225e1c24d7a097649f98f4534038826a63bba161948be6091056867db3
     volumes:
       - ./config.yaml:/app/config.yaml
     command:
