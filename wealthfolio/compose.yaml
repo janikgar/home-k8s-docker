@@ -3,7 +3,7 @@ services:
     ports:
       - '8088:8088'
     container_name: wealthfolio
-    image: ghcr.io/wealthfolio/wealthfolio:3.13.1@sha256:de81c74af1e16ab08287f9f0dde8fcf250419ba333e09ee9eeaa08a3115d0434
+    image: ghcr.io/wealthfolio/wealthfolio:3.14.1@sha256:7da100a0b779cd033fce6ff903637092a6ad0d413a94de401f548b5272e90be9
     env_file: .env
     dns:
       - 100.100.100.100
